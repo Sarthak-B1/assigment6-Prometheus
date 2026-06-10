@@ -1,0 +1,10 @@
+---
+- name: Test Prometheus Deployment Configuration
+  hosts: localhost
+  tasks:
+    - name: Ping host
+      ansible.builtin.ping:
+
+    - name: Print deployment status
+      ansible.builtin.debug:
+        msg: "Prometheus installation simulated successfully!"
